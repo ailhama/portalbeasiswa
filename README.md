@@ -19,8 +19,8 @@ Fitur utama meliputi input data mahasiswa, pendaftaran beasiswa, upload berkas, 
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/beasiswa-app.git
-cd beasiswa-app
+git clone https://github.com/ailhama/portalbeasiswa.git
+cd portalbeasiswa
 ```
 
 ### 2. Install Dependencies
@@ -77,7 +77,7 @@ Akses di: [http://localhost:8000](http://localhost:8000)
 ## 👨‍💻 Developer
 
 -   Nama: [Audi Ilham Atmaja]
--   Email: [audiatmaja"gmail.com]
+-   Email: [audiatmaja@gmail.com]
 
 ---
 
